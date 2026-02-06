@@ -1,0 +1,22 @@
+        body { background-color: #f4f7f6; }
+        .profile-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            min-height: 250px;
+        }
+        .info-label {
+            font-weight: 600;
+            color: #495057;
+        }
+        footer {
+            margin-top: 50px;
+            padding: 20px 0;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }

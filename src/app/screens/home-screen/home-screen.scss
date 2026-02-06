@@ -1,0 +1,15 @@
+.hero-section {
+            padding: 100px 0;
+            background-color: #f8f9fa;
+        }
+        .tech-card i {
+            font-size: 2.5rem;
+            color: #0d6efd;
+        }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Importante para el espacio de abajo */
+    overflow-x: hidden; /* Evita el scroll horizontal innecesario */
+}

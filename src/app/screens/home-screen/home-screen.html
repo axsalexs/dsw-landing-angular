@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de Sitios Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="home-screen.scss">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" routerLink="/home">
+              <i class="bi bi-code-square me-2"></i>
+              DevProject
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" routerLink="/home"><i class="bi bi-house-door me-1"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/perfil"><i class="bi bi-person-circle me-1"></i> Perfil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/documentacion"><i class="bi bi-file-earmark-text me-1"></i> Documentación</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Desarrollo de Sitios Web</h1>
+            <p class="lead mx-auto" style="max-width: 700px;">
+                Explora las metodologías y herramientas más modernas para la creación de aplicaciones
+                escalables. Esta plataforma centraliza la documentación y el progreso de nuestro stack tecnológico.
+            </p>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow-sm tech-card">
+                    <div class="card-body py-5">
+                        <i class="bi bi-layers-half mb-3"></i>
+                        <h5 class="card-title">Angular</h5>
+                        <p class="card-text text-muted">Framework robusto para el desarrollo de SPAs con una arquitectura basada en componentes.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow-sm tech-card">
+                    <div class="card-body py-5">
+                        <i class="bi bi-file-earmark-text mb-3"></i>
+                        <h5 class="card-title">TypeScript</h5>
+                        <p class="card-text text-muted">Superset de JavaScript que añade tipado estático, ideal para proyectos de gran escala.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow-sm tech-card">
+                    <div class="card-body py-5">
+                        <i class="bi bi-box-seam mb-3"></i>
+                        <h5 class="card-title">Node / NPM</h5>
+                        <p class="card-text text-muted">Entorno de ejecución y gestor de paquetes esencial para manejar dependencias y scripts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer class="text-center py-4 bg-white border-top mt-5">
+        <p class="mb-1"><strong>Alexandro Gonzalez Sánchez ©</strong> | Primavera 2026</p>
+        <p class="text-muted">BUAP – FCC | Desarrollo de Sitios Web</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/bootstrap.bundle.min.js"></script>
+</body>
+</html>
